@@ -4,9 +4,10 @@ import hardhatEthers from "@nomicfoundation/hardhat-ethers";
 import hardhatMocha from "@nomicfoundation/hardhat-mocha";
 import hardhatTypechain from "@nomicfoundation/hardhat-typechain";
 import hardhatUpgrades from "@openzeppelin/hardhat-upgrades";
+import hardhatEthersChaiMatchers from "@nomicfoundation/hardhat-ethers-chai-matchers";
 
 export default defineConfig({
-  plugins: [hardhatToolboxViemPlugin, hardhatEthers, hardhatMocha, hardhatTypechain,hardhatUpgrades],
+  plugins: [hardhatToolboxViemPlugin, hardhatEthers, hardhatMocha, hardhatTypechain,hardhatUpgrades, hardhatEthersChaiMatchers],
   solidity: {
     profiles: {
       default: {
