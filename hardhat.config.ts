@@ -7,7 +7,7 @@ import hardhatUpgrades from "@openzeppelin/hardhat-upgrades";
 import hardhatEthersChaiMatchers from "@nomicfoundation/hardhat-ethers-chai-matchers";
 
 export default defineConfig({
-  plugins: [hardhatToolboxViemPlugin, hardhatEthers, hardhatMocha, hardhatTypechain,hardhatUpgrades, hardhatEthersChaiMatchers],
+  plugins: [hardhatToolboxViemPlugin, hardhatEthers, hardhatMocha, hardhatTypechain, hardhatUpgrades, hardhatEthersChaiMatchers],
   solidity: {
     profiles: {
       default: {
@@ -37,7 +37,7 @@ export default defineConfig({
       type: "http",
       chainType: "l1",
       url: configVariable("SEPOLIA_RPC_URL"),
-      accounts: [configVariable("SEPOLIA_PRIVATE_KEY")],
+      accounts: [configVariable("SEPOLIA_PRIVATE_KEY"), configVariable("SEPOLIA_PRIVATE_KEY_2"), configVariable("SEPOLIA_PRIVATE_KEY_3")],
     },
   },
 });
